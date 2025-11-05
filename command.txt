@@ -1,0 +1,7 @@
+# mvn archetype:generate -DgroupId=com.example -DartifactId=java-quotes-app -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+
+#
+
+mvn clean install
+mvn package
+mvn compile
